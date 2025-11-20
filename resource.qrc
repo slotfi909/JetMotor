@@ -1,0 +1,17 @@
+<RCC>
+    <qresource prefix="/images">
+        <file>res/images/up.png</file>
+        <file>res/images/up-error.png</file>
+        <file>res/images/up-simulator.png</file>
+        <file>res/images/up-success.png</file>
+        <file>res/images/down_arrow.png</file>
+        <file>res/images/checkbox.png</file>
+        <file>res/images/down-arrow_vs.png</file>
+        <file>res/images/check.svg</file>
+        <file>res/images/Double-check.svg</file>
+        <file>res/images/double-check.png</file>
+    </qresource>
+    <qresource prefix="/fonts">
+        <file>res/fonts/FontAwesome5_solid.otf</file>
+    </qresource>
+</RCC>
